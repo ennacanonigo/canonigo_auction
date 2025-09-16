@@ -1,0 +1,15 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.vsidx
+*.user
+*.suo
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore PHPStorm/IDEA
+.idea/
+
+# Ignore XAMPP temp/log files
+*.log
